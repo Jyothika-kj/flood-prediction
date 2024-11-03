@@ -6,14 +6,12 @@ from tensorflow.keras.layers import Dense
 from sklearn.preprocessing import MinMaxScaler
 
 # Load the dataset
-data = pd.read_csv('data/data1.csv')  # Adjust the path if needed
+data = pd.read_csv('data/data1.csv')  
 
 data.drop_duplicates(inplace=True)
-#print(f"number of rows after removing duplicates: {data.shape[0]}")
-# Assuming 'id' is the column name for the unique identifier and 'flood_probability' is the target
 features = data.drop(['id', 'FloodProbability'], axis=1)
 target = data['FloodProbability']
-#print(features.columns.tolist())
+
 # Scale features in the range 0 to 1
 scaler = MinMaxScaler(feature_range=(0,1))
 scaled_features = scaler.fit_transform(features)
@@ -38,4 +36,4 @@ model.compile(optimizer='adam', loss='mean_squared_error', metrics=['mae'])
 history = model.fit(X_train, y_train, epochs=100, batch_size=32, validation_data=(X_val, y_val), verbose=1)
 
 # Save the model
-model.save('data/trained_model.h5')
+model.save('data/neuralNetwork_model.h5')

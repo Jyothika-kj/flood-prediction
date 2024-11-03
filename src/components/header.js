@@ -11,6 +11,7 @@ function Header() {
             <ul className={Styles['nav-nav']}>
               <li className={Styles['nav-item']}><Link to="/" className={Styles['nav-link']}>Home</Link></li>
               <li className={Styles['nav-item']}><Link to="/Predictor" className={Styles['nav-link']}>Predict</Link></li>
+              <li className={Styles['nav-item']}><Link to="/Weather" className={Styles['nav-link']}>Weather</Link></li>
               <li className={Styles['nav-item']}><Link to="/Contact" className={Styles['nav-link']}> Contact</Link></li>
               <li className={Styles['nav-item']}><Link to="/About" className={Styles['nav-link']}> About</Link></li>
             </ul>

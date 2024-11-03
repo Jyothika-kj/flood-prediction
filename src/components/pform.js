@@ -26,7 +26,7 @@ function Pform() {
   });
 
   const [prediction, setPrediction] = useState(null);  // State for prediction
-  const [pieChart, setPieChart] = useState(null);      // State for pie chart image
+  const [barGraph, setBarGraph] = useState(null);      // State for pie chart image
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -50,9 +50,9 @@ function Pform() {
       console.log(result);
 
       // Check if flood probability and pie chart data exist before updating state
-      if (result.flood_probability !== undefined && result.pie_chart) {
+      if (result.flood_probability !== undefined && result.bar_graph) {
         setPrediction(result.flood_probability);
-        setPieChart(result.pie_chart);
+        setBarGraph(result.bar_graph);
       } else {
         console.error('Prediction or pie chart data not found in response:', result);
       }
@@ -296,11 +296,11 @@ function Pform() {
         </form>
         {prediction !== null && (
           <div style={{ textAlign: 'center' }}>
-            <h2>Flood Probability: {prediction.toFixed(2)}%</h2>
-            {pieChart && (
+            <h2>Flood Probability Prediction by Different Models</h2>
+            {barGraph && (
               <img 
-                src={`data:image/png;base64,${pieChart}`} 
-                alt="Flood Probability Pie Chart" 
+                src={`data:image/png;base64,${barGraph}`} 
+                alt="Flood Probability bar graph" 
                 style={{ width: '300px', height: '300px' }} 
               />
             )}

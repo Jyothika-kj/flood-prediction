@@ -6,6 +6,7 @@ import Home from './pages/home'
 import Predictor from './pages/predictor';
 import Contact from './pages/contact';
 import About from './pages/about';
+import Weather from './components/weather';
 
 
 function App() {
@@ -17,9 +18,9 @@ function App() {
           <Routes>
             <Route path='/' element={<Home/>}/>
             <Route path='/Predictor' element={<Predictor/>}/>
+            <Route path='/Weather' element={<Weather/>}/>
             <Route path='/Contact' element={<Contact/>}/>
             <Route path='/About' element={<About/>}/>
-            
           </Routes>
         
      
