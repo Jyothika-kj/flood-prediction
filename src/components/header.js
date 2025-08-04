@@ -6,7 +6,7 @@ function Header() {
   return (
     <div>
       <header  className={Styles.Header}>
-        <h2 className={Styles.logo}>&lt; flood.p /&gt;</h2>
+
         <nav className={Styles.Nav}>
             <ul className={Styles['nav-nav']}>
               <li className={Styles['nav-item']}><Link to="/" className={Styles['nav-link']}>Home</Link></li>
