@@ -71,8 +71,8 @@ function Pform() {
           {/* Your select elements here */}
           <div className={Styles.row}>
               <label htmlFor="MonsoonIntensity">Monsoon Intensity</label>
-              <select name="MonsoonIntensity" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="MonsoonIntensity" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Minimal Rain</option>
               <option value=".25">Very Light Rain</option>
               <option value=".5">Moderate Rain</option>
@@ -81,8 +81,8 @@ function Pform() {
               </select>
 
               <label htmlFor="TopgraphyDrainage">Topography Drainage</label >
-              <select name="TopgraphyDrainage" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>  
+              <select name="TopgraphyDrainage" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>  
               <option value="0">Efficient Drainage</option>
               <option value=".25">Good Drainage</option>
               <option value=".5">Moderate Drainage</option>
@@ -93,8 +93,8 @@ function Pform() {
               
             <div className={Styles.row}>
               <label htmlFor="RiverManagement">River Management</label>
-              <select name="RiverManagement" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="RiverManagement" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Well-Managed</option>
               <option value=".25">Slightly Managed</option>
               <option value=".5">Moderately Managed</option>
@@ -103,8 +103,8 @@ function Pform() {
               </select>
 
               <label htmlFor="Deforestation">Deforestation</label>
-              <select name="Deforestation" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="Deforestation" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Minimal Deforestation</option>
               <option value=".25">Slightly Deforestation</option>
               <option value=".5">Moderately Deforestation</option>
@@ -115,8 +115,8 @@ function Pform() {
             
             <div className={Styles.row}> 
               <label htmlFor="Urbanization">Urbanization</label>
-              <select name="Urbanization" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="Urbanization" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Rural Area</option>
               <option value=".25">Low Urbanization</option>
               <option value=".5">Moderately Urbanization</option>
@@ -125,8 +125,8 @@ function Pform() {
               </select>
 
               <label htmlFor="ClimateChange">Climate Change</label>
-              <select name="ClimateChange" id="" className={Styles.box} required onChange={handleChange}> 
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="ClimateChange" id="" className={Styles.box} required onChange={handleChange} defaultValue=""> 
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Low Impact</option>
               <option value=".25">Slight Impact</option>
               <option value=".5">Moderate Impact</option>
@@ -137,8 +137,8 @@ function Pform() {
         
             <div className={Styles.row}>
               <label htmlFor="DamsQuality">Dams Quality</label>
-              <select name="DamsQuality" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="DamsQuality" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Good Condition</option>
               <option value=".25">Slightly Damaged</option>
               <option value=".5">Moderate Condition</option>
@@ -147,8 +147,8 @@ function Pform() {
               </select>
 
               <label htmlFor="Siltation">Siltation</label>
-              <select name="Siltation" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="Siltation" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Minimal Silt Buildup</option>
               <option value=".25">Slight Silt Buildup</option>
               <option value=".5">Moderate Silt Buildup</option>
@@ -159,8 +159,8 @@ function Pform() {
             
             <div className={Styles.row}>
               <label htmlFor="AgriculturalPractices">Agricultural Practices</label>
-              <select name="AgriculturalPractices" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="AgriculturalPractices" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Sustainable Practices</option>
               <option value=".25">Slightly Sustainable</option>
               <option value=".5">Moderate Practices</option>
@@ -169,8 +169,8 @@ function Pform() {
               </select> 
 
               <label htmlFor="Encroachments">Encroachments</label>
-              <select name="Encroachments" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="Encroachments" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">No Encroachments</option>
               <option value=".25">Minimal Encroachments</option>
               <option value=".5">Moderate Encroachments</option>
@@ -181,8 +181,8 @@ function Pform() {
              
              <div className={Styles.row}>
               <label htmlFor="IneffectiveDisasterPreparedness">Ineffective Disaster Preparedness</label>
-              <select name="IneffectiveDisasterPreparedness" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="IneffectiveDisasterPreparedness" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Well Prepared</option>
               <option value=".25">Some Preparedness</option>
               <option value=".5">Moderate Preparedness</option>
@@ -191,8 +191,8 @@ function Pform() {
               </select> 
 
               <label htmlFor="DrainageSystems">Drainage Systems</label>
-              <select name="DrainageSystems" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="DrainageSystems" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Efficient Systems</option>
               <option value=".25">Slightly Inefficient</option>
               <option value=".5">Moderate Systems</option>
@@ -203,8 +203,8 @@ function Pform() {
            
             <div className={Styles.row}>
               <label htmlFor="CoastalVulnerability">Coastal Vulnerability</label>
-              <select name="CoastalVulnerability" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="CoastalVulnerability" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Low Risk</option>
               <option value=".25">Slight Risk</option>
               <option value=".5">Moderate Risk</option>
@@ -213,8 +213,8 @@ function Pform() {
               </select> 
 
               <label htmlFor="Watersheds">Watersheds</label>
-              <select name="Watersheds" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="Watersheds" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Good Management</option>
               <option value=".25">Slightly Managed</option>
               <option value=".5">Moderate Management</option>
@@ -225,8 +225,8 @@ function Pform() {
             
             <div className={Styles.row}>
               <label htmlFor="Landslides">Landslides</label>
-              <select name="Landslides" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="Landslides" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Low Risk</option>
               <option value=".25">Slight Risk</option>
               <option value=".5">Moderate Risk</option>
@@ -235,8 +235,8 @@ function Pform() {
               </select>
 
               <label htmlFor="DeterioratingInfrastructure">Deteriorating Infrastructure</label>
-              <select name="DeterioratingInfrastructure" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="DeterioratingInfrastructure" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Good Condition</option>
               <option value=".25">Minor Issues</option>
               <option value=".5">Moderate Deterioration</option>
@@ -247,8 +247,8 @@ function Pform() {
             
             <div className={Styles.row}>
               <label htmlFor="PopulationScore">Population Score</label>
-              <select name="PopulationScore" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="PopulationScore" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">Low Density</option>
               <option value=".25">Slight Density</option>
               <option value=".5">Moderate Density</option>
@@ -257,8 +257,8 @@ function Pform() {
               </select> 
 
               <label htmlFor="WetlandLoss">Wetland Loss</label>
-              <select name="WetlandLoss" id="" className={Styles.box} required onChange={handleChange}>
-              <option value="" disabled selected hidden>Select an option</option>
+              <select name="WetlandLoss" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+              <option value="" disabled hidden>Select an option</option>
               <option value="0">No Loss</option>
               <option value=".25">Minimal Loss</option>
               <option value=".5">Moderate Loss</option>
@@ -269,8 +269,8 @@ function Pform() {
 
             <div className={Styles.row}>
             <label htmlFor="InadequatePlanning">Inadequate Planning</label>
-            <select name="InadequatePlanning" id="" className={Styles.box} required onChange={handleChange}>
-            <option value="" disabled selected hidden>Select an option</option>
+            <select name="InadequatePlanning" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+            <option value="" disabled hidden>Select an option</option>
             <option value="0">Effective Planning</option>
             <option value=".25">Some Planning</option>
             <option value=".5">Moderate Planning</option>
@@ -279,8 +279,8 @@ function Pform() {
             </select>
 
             <label htmlFor="PoliticalFactors">Political Factors</label>
-            <select name="PoliticalFactors" id="" className={Styles.box} required onChange={handleChange}>
-            <option value="" disabled selected hidden>Select an option</option>
+            <select name="PoliticalFactors" id="" className={Styles.box} required onChange={handleChange} defaultValue="">
+            <option value="" disabled hidden>Select an option</option>
             <option value="0">Stable Environment</option>
             <option value=".25">Slight Instability</option>
             <option value=".5">Moderate Instability</option>

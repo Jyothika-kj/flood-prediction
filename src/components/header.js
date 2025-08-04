@@ -5,9 +5,9 @@ import Styles from '../styles/header.module.css'
 function Header() {
   return (
     <div>
-      <header  class={Styles.Header}>
+      <header  className={Styles.Header}>
         <h2 className={Styles.logo}>&lt; flood.p /&gt;</h2>
-        <nav class={Styles.Nav}>
+        <nav className={Styles.Nav}>
             <ul className={Styles['nav-nav']}>
               <li className={Styles['nav-item']}><Link to="/" className={Styles['nav-link']}>Home</Link></li>
               <li className={Styles['nav-item']}><Link to="/Predictor" className={Styles['nav-link']}>Predict</Link></li>
