@@ -5,6 +5,9 @@
 /.pnp
 .pnp.js
 
+data/*.pkl
+data/*.h5
+
 # testing
 /coverage
 
